@@ -37,6 +37,13 @@ We need a way to describe parameters designed to be changed, and the validation 
 
 The ideal way would allow the metadata to be used by GUIs, to provide user input guidance. 
 
+## Automated, published test examples.
+For a CodeCAD framework, working examples are crucial-- both to get people started, and to make sure that the product works.  Though unit tests are fine, there's simply no substitute for running a script and checking that that resulting 3d object looks right. 
+
+These examples http://parametricparts.com/docs/examples.html are created automatically by sphinxdoc, with the help of a script.  It allows the examples, documentation, and test cases all to be the same document.  Really quite nice.
+
+We really need to set up a CI loop, and publish somethign similar from the CQ repo. Right now, the best examples are over on ParametricParts-- which uses CQ but an older version. 
+
 ## More features.
 There are quite a few geometric features that we need. These are too numerous to list in the roadmap, they are on a separate page https://github.com/dcowden/cadquery/wiki/Future-Ideas
 
