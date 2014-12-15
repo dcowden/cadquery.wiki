@@ -38,7 +38,7 @@ We need a way to describe parameters designed to be changed, and the validation 
 The ideal way would allow the metadata to be used by GUIs, to provide user input guidance. 
 
 ## More features.
-There are quite a few geometric features that we need. These are too numerous to list in the roadmap, they are on a separate page
+There are quite a few geometric features that we need. These are too numerous to list in the roadmap, they are on a separate page https://github.com/dcowden/cadquery/wiki/Future-Ideas
 
 # Important Directions
 This section lists things that we will probably NOT change about CQ anytime soon, and why.
