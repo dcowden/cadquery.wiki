@@ -1,3 +1,12 @@
+# Philosophy
+
+CadQuery selectors are inspired by jQuery selectors.  The concepts are nearly the same-- only with jQuery you are querying an HTML document, and in CadQuery you are querying a feature tree.
+
+Before writing cadQuery selectors, it is good to have a look at how they work in jQuery. Its been an incredibly easy to use, powerful, and flexible approach:
+
+http://api.jquery.com/category/selectors/
+
+
 # Selector Chaining
 You should be able to chain selectors, similar to how you can do it with jQuery:
     
