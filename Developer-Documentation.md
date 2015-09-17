@@ -42,6 +42,7 @@ Based on PM conversations with Dave we're a ways from getting serious about a GU
 * Internationalization could be supported
 * Meta data should show that code was auto generated
 * Add DXF import per [issue #76](https://github.com/dcowden/cadquery/issues/76)
+* Add Polar Coordinate lineTo Variation per [issue #75](https://github.com/dcowden/cadquery/issues/75)
 
 # Roadmap
 
