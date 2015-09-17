@@ -41,6 +41,7 @@ Based on PM conversations with Dave we're a ways from getting serious about a GU
   * Has built-in language commands
 * Internationalization could be supported
 * Meta data should show that code was auto generated
+* Add DXF import per [issue #76](https://github.com/dcowden/cadquery/issues/76)
 
 # Roadmap
 
