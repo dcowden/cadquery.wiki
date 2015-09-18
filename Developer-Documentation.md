@@ -29,6 +29,7 @@ Based on PM conversations with Dave we're a ways from getting serious about a GU
 * Ability to easily handle exploded assemblies (could be done in straight Python code too)
 * Interference detection and highlighting between assembly parts
 * Hole mis-alignment detection and highlighting between assembly parts
+* Convert native FreeCAD objects that have been created through the GUI into native CadQuery objects
 
 **2D Functionality**
 * Easily generated drawings that update automatically when the assemblies are changed
